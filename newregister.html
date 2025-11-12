@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+<head>
+<style>
+fieldset {
+	  margin:0 auto;
+	}
+.pd {
+	display:flex;
+	gap:10px;
+	align-items:center;
+    }
+input {
+	  height:25px;
+	  padding:0 10px;
+	  font-size:16px;
+	  border:1px solid red;
+	  border-radius:5px;
+	  border-sizing:border-box;
+      }
+select {
+	   border-color:green;
+	   outline:none;
+       }
+</style>
+<title>Untitled Document</title>
+</head>
+<body>
+<form action="connection.php" method="POST">
+<div class="pd">
+<fieldset > 
+<legend> PERSONAL DETAILS</legend><br><br>
+NAME:
+<input type="text" name="NAME">
+<br><br>
+DOB:
+<input type="date" name="DOB">
+<br>
+<br>
+GENDER:<select name="GENDER" id="gender">
+<option value="female">Female</option>
+<option value="male">Male</option>
+<option value="trans">Transgender</option>
+</select><br><br>
+FATHERS NAME:<input type="text" name="FATHERSNAME"><br><br>
+MOTHERS NAME:<input type="text" name="MOTHERSNAME"><br><br>
+MATRICULATION BOARD:
+<select name="MATRICULATIONBOARD" id="board">
+<option value="kerala">Kerala Board of Public Examination</option>
+<option value="icse">Indian Certificate for Secondary Education</option>
+<option value="cbse">Central Board of Secondary Education</option>
+</select><br><br>
+CANDIDATE MOBILE NUMBER:<input type="tel" name="CANDIDATEMOBILENUMBER"><br><br>
+CANDIDATE E-MAIL ID:<input type="email" name="CANDIDATEEMAILID"><br><br><br>
+PASSWORD:
+<input type="password" name="PASSWORD"><br><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+<input type="SUBMIT" >
+</fieldset>
+</div>
+</form>
+</body>
+</html>

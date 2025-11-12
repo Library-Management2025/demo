@@ -1,0 +1,81 @@
+#head {
+	   background-color:#C4DFE6;
+	   height:120px;
+      }
+li {
+	      list-style-type:none;
+		  display:inline;
+   }
+a {
+	 text-decoration:none;
+	 color:#990011;
+     }
+  #navigation {
+	           padding:25px;
+			   font-size:20px;
+	           background-color:#FCF6F5;
+			   height:50px;
+			   margin-top:29px;
+			   color: #990011;
+              }
+#in,#btn,#btn1 {
+     border-radius:20px; 
+	 padding:15px; 
+	 color:#990011;    
+     }
+#btn1 {
+	  margin-left:1050px;
+	  margin-top:-60px;
+	  width:200px;
+     }
+#in {
+	background-color:#FCF6F5;
+     }
+#btn {
+	  background-color:#FCF6F5;
+	  width:200;
+      }
+#search {
+	     margin-left:775px;
+		 margin-top:-85px;
+         }
+#animation {
+	        color:red;
+			background-color:#C4DFE6;
+			height:40px;
+			top:20px;
+           }
+#footer,td,th {
+	     background-color:black;
+		 color:white;
+		 border-style:none;
+		 padding-right:5px;
+        }
+#hq {
+	    height:100%;
+		width:100%;
+       }
+table {
+	  height:250px;
+	  padding:10px;
+	  padding-top:25px;
+      }
+#logokpsc{
+	padding:20px;
+	      }
+#pds{
+	text-align:left;
+	postion:absolute;
+	}
+#cu{
+	padding-bottom:50px;
+	padding-right:15px;
+	text-align:center;
+	}
+#usel{
+	left:25px;
+	text-decoration:underline;
+	}
+hr{
+	width:95%;
+	}
